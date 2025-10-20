@@ -8,6 +8,10 @@ public class GitexampleApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(GitexampleApplication.class, args);
+
+		long var1;
+		long var2;
+
 	}
 
 }
